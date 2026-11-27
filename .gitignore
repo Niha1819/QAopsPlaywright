@@ -1,0 +1,16 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Local credentials, browser state, and generated screenshots
+.env
+.env.*
+!.env.example
+/state.json
+/screenshot.png
+/partialScreenshot.png
